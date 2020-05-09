@@ -25,7 +25,7 @@ else Fail
 ```
 + From the code above hacker can attack at variable user and pwd, that mean hacker can inject ___malicious string___ to the back-end via these two variable but hacker cannot login to the website, if the result from the query is empty.
 
-+ If hacker put `' OR 1=1 --` as a malicious string at user variable, it will returen ___true___ and then retrn all record as a result. It mean hacker can enter to the website, because the result is nut empty
++ If hacker put `' OR 1=1 --` as a malicious string at user variable, it will return ___true___ and then retrn all record as a result. It mean hacker can enter to the website, because the result is nut empty
 
 ### <u>Example 3</u>
 Login using wildcard query  
