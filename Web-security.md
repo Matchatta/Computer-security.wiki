@@ -26,7 +26,7 @@ else Fail
 __Server execution__
 ```PHP
 set UserFound = execute("SELECT * FROM UserTable  WHERE 
-username =' " ' OR 1=1 --") & " ' AND 
+username =' " & "' OR 1=1 --" & " ' AND 
 password=' " & form("pwd") & " ' ");
 if not UserFound.EOF
     Authenication correct
