@@ -159,15 +159,15 @@ __Explaination__ : Attackers try to check that this page is vulnerable to SQL In
 + Escaping Quotes
 + Prepare statements
 
-### <u>Validate all input</u>
+### <u>+ Validate all input</u>
 Filter out any character that has special meaning that can cause SQL Injection, check the data type(e.g., id field must be integer)
 ### <u> Whitelist permitted characters</u>
 1. Blacklisting "bad" characters doesn't work
 2. Allow only good set of safe values: using ___regular expression___ to filter the input string.
-### <u> Escaping Quotes</u>
+### <u>+ Escaping Quotes</u>
 Special character such as __'__ provide distinction betwen data and code in queries: Different database have different rules for escaping  
 __Example__: escape(o'connor) = o\\'connor __OR__  o''connor
-### <u> Prepare statements</u>
+### <u>+ Prepare statements</u>
 Allow creation of static queries with bind variables; this preserves the structure of the intended query,
 
 __Steps__
