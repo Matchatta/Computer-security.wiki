@@ -139,3 +139,13 @@ __Explaination__ :
 
 If the second manipulate can return result from database, it means this page is vulnerable to SQL injection
 
+__Example for time-based__
+```
+    /--Before manipulate--/
+    http://www.shop.local/item.php?id=34 
+
+    /--First manipulate--/
+    http://www.shop.local/item.php?id=34 andif(1=1, sleep(10), false)
+
+```
+__Explaination__ : Attackers try to check that this page is vulnerable to SQL Injection by using delay command to delay response from database. If the page delays for 10 second to show the result from database, it means this page is vulnerable to SQL Injection,
