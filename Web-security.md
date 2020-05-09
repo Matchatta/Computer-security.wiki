@@ -1,5 +1,5 @@
 # Lecture: <u>Web Technology and Web Application Security</u>
-## Sql injection
+## Sql Injection
 __SQL injection__ usually occurs when you ask a user for input, like their username/userid, and instead of a name/id, the user gives you an SQL statement that you will unknowingly run on your database
 </br></br></br> 
 
