@@ -17,8 +17,8 @@ From the example, the ___malicious string___ is `'; DROP TABLE USERS;--`. Theref
 __Authenication with Back-End DB__
 ```PHP
 set UserFound = execute("SELECT * FROM UserTable  WHERE 
-username =' " & form("user") & " ' AND 
-password=' " & form("pwd") & " ' ");
+username ='" & form("user") & "'AND 
+password='" & form("pwd") & "'");
 if not UserFound.EOF
     Authenication correct
 else Fail
@@ -26,8 +26,8 @@ else Fail
 __Server execution__
 ```PHP
 set UserFound = execute("SELECT * FROM UserTable  WHERE 
-username =' " & "' OR 1=1 --" & " ' AND 
-password=' " & form("pwd") & " ' ");
+username ='" & "' OR 1=1 --" & "'AND 
+password='" & form("pwd") & "'");
 if not UserFound.EOF
     Authenication correct
 else Fail
