@@ -23,6 +23,10 @@ if not UserFound.EOF
     Authenication correct
 else Fail
 ```
+__Input__
+```
+' OR 1=1 --
+```
 __Server execution__
 ```PHP
 set UserFound = execute("SELECT * FROM UserTable  WHERE 
