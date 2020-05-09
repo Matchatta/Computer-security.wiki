@@ -35,7 +35,7 @@ else Fail
 __SQL execution__
 
 ```sql
-SELETE * FROM  UserTable  WHERE username = '' OR 1=1 -- AND password = ''
+SELECT * FROM  UserTable  WHERE username = '' OR 1=1 -- AND password = ''
 ```
 + From the code above hacker can attack at variable user and pwd, that mean hacker can inject ___malicious string___ to the back-end via these two variable but hacker cannot login to the website, if the result from the query is empty.
 
