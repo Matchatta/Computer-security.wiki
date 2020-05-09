@@ -149,3 +149,48 @@ __Example for time-based__
 
 ```
 __Explaination__ : Attackers try to check that this page is vulnerable to SQL Injection by using delay command to delay response from database. If the page delays for 10 second to show the result from database, it means this page is vulnerable to SQL Injection,
+
+---
+
+## How to prevent SQL Injection
+
++ Validate all input
++ Whitelist permitted characters
++ Escaping Quotes
++ Prepare statements
+
+### <u>Validate all input</u>
+Filter out any character that has special meaning that can cause SQL Injection, check the data type(e.g., id field must be integer)
+### <u> Whitelist permitted characters</u>
+1. Blacklisting "bad" characters doesn't work
+2. Allow only good set of safe values: using ___regular expression___ to filter the input string.
+### <u> Escaping Quotes</u>
+Special character such as __'__ provide distinction betwen data and code in queries: Different database have different rules for escaping  
+__Example__: escape(o'connor) = o\\'connor __OR__  o''connor
+### <u> Prepare statements</u>
+Allow creation of static queries with bind variables; this preserves the structure of the intended query,
+
+__Steps__
+1. Prepare an SQL query with empty values as placeholders (with a question  mark for each value).
+2. Bind variables to the placeholders by stating each variable, along with its type.
+3. Execute query.
+
+__The four variable types allowed:__
++ string: __s__
++ integer: __i__
++ double: __d__
++ blob: __b__
+
+__Example__
+```PHP
+$stmt = $mysqli->prepare("SELECT * FROM student WHERE name = ? ");
+$stmt->bind_param("s", $_POST['name']);
+$stmt->execute();
+//fetching result would go here, but will be covered later
+$stmt->close();
+```
+__Attacker Input__
+```
+Robert'); DROP TABLE student; --
+```
+The input will be treat like a normal string not query.
