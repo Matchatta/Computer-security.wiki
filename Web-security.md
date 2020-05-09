@@ -58,7 +58,7 @@ __Input__
 ``` 
 For bith username and password  
 
-__Server execute__
+__SQL execution__
 ```sql
 SELECT * FROM user = '' OR WHERE pwd LIKE '%' AND pwd = '' OR WHERE pwd LIKE '%'
 ```  
@@ -76,7 +76,7 @@ __Input__
 ```
 'exec xp_cmdshell 'net user badguy badpwd'/ ADD --
 ```
-__Server execute__
+__SQL execution__
 ```sql
 SELECT * FROM user = ''exec xp_cmdshell 'net user badguy badpwd'/ ADD -- AND pwd = 'passwrd'
 ```
@@ -96,7 +96,7 @@ __Input__
 ```
 ' AND 1=0 UNION SELECT * FROM credicards --
 ```
-__Server execute__
+__SQL execution__
 ```sql
 SELECT * FROM user = '' AND 1=0 UNION SELECT * FROM credicards --AND pwd = 'passwrd'
 ```
@@ -119,7 +119,7 @@ sql = "UPDATE USERS SET passwd= '"+ escape(new_passwd) + "' WHERE uname='" + una
 ```
 From code above Username not escape, because originally escape before entering DB, now it is inside our trust zone (DB)
 
-__Execute in database__
+__SQL execution__
 + _new_passwd = "cracked"_
 + _uname = "admin"_  
 ```SQL
