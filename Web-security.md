@@ -498,6 +498,7 @@ Serialization will be not secure if we use unserialize() on __user supplied data
 + Not use in get request
 + Not use deserialize with data supplied.
 
+## Exercises
 __Code__
 ```PHP
 <?php
