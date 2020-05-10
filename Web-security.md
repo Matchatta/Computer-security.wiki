@@ -296,7 +296,7 @@ __<u>Server-side requestr Forgery (SSRF) attack</u>__
 
 ___SSFR attack___ use vulnerability of XML that is including the external source feature called Document Type definition (DTD). It can use by keyword "SYSTEM" and follow by the target uri.
 
-```HTML
+```XML
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
 "http://wwww3.org/TR/xhtml1/DTD/html1-transitional.dtd" [
 <!ENTITY chapter.1 SYSTEM "./chapter1.xml">
@@ -313,7 +313,7 @@ ___SSFR attack___ use vulnerability of XML that is including the external source
 ```
 
 ___Attack Request___
-```HTML
+```XML
 <?xml version="1.0" encoding="UTF-8"?> 
 <!DOCTYPE note [
 <!ENTITY file SYSTEM "file:////etc/passwd">
