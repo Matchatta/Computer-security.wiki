@@ -11,8 +11,10 @@
 
 ### __Example of perimeter__
 #### One perimeter
+
 ![1p](onep.jpg)
 #### Two perimeter
+
 ![1p](twop.jpg)
 
 ### Security Zones
@@ -127,6 +129,7 @@ There is only ine protection that can against this vulnerability, that is blocki
 + Flag = 6-bit in TCP header
     + URG (urgent), ACK, PSH (push), RST (reset), SYN (sync seqno), FIN (finish)
 + Abuse the setting of these flags may cause the servers to crash or hang
+
 ![flag](flag.png)
 #### Example
 + Send a packet with both SYN and FIN bits set
@@ -134,16 +137,19 @@ There is only ine protection that can against this vulnerability, that is blocki
 + It generates a reply segment with corresponding ACK flag set, and performs a state-transition to the state SYN-RCVD
 + Then, processes FIN flag, performs a transition to the state CLOSE-WAIT, and sends ACK segment back to attacker .. No more packets sent from attacker
 + Victim connection gets stuck in this state until keep-alive timer expires
+
 ![flag](flag2.jpg)
 ### TCP Session Hijacking
 + TCP session hijacking happens when a hacker takes over a TCP session between two machines
 + Since most authentication only occurs at the start of a TCP session, this allows the hacker to gain access to a machine.
 + Use __Source routing__ or __guess Seq. No.__ or __Use ARP Spoofing__
+
 ![hijack](hijacking.png)
 ### ARP Spoofing
 + ARP maps MAC addresses to IP addresses.
 + Attacker sends ARP reply telling his MAC address 
 + Attacker can get information from victim
+
 ![arp](arp.png)
 ### TCP SYN Attack
 + TCP/IP relies on the use of multiple timers during the lifetime of a session
@@ -151,6 +157,7 @@ There is only ine protection that can against this vulnerability, that is blocki
 + They are critical for proper and accurate data transmission, and could be exploited
     + After receiving SYN,  no limit is set on the time to wait
     + Sending many packets cause multiple TCP sessions to stay open
+
 ![tcp](TCP.png)
 ![tcp](TCP2.jpg)
 ## DoS Attack
@@ -187,6 +194,7 @@ There is only ine protection that can against this vulnerability, that is blocki
 + It attacks the ability of a server to respond to TCP connection requests 
 + overflowing tables used to manage them
 + Hence, this is an attack on system resources
+
 ![syn](syn.png)
 
 #### Attackers often use spoofed addresses either
@@ -219,6 +227,7 @@ There is only ine protection that can against this vulnerability, that is blocki
 + Attacker can flood a SIPproxy with many INVITErequests with spoofed IP’s
 + Attacker can use Botnetto generate many INVITErequests for DDoS attack
 + A lot of load on SIP proxy will cause DoS
+
 ![initiation](initiation.png)
 ![invite](invite.png)
 ![sip](sip.png)
@@ -254,6 +263,7 @@ __Slowloris__
 + often compromised PC’s / workstations
     + __zombies__ with backdoor programs installed
     + Large collection of zombies form a botnet under attacker’s control
+
 ![ddos](ddos.png)
 ### Reflection Attack
 + use normal behavior of network
@@ -265,10 +275,12 @@ __Slowloris__
 + prevent if block source spoofed packets
 + further variation creates a __self-contained loop__ between intermediary and target e.g. echo service
 + fairly easy to filter and block suspicious combinations of source & destination ports
+
 ![reflection](reflection.png)
 ### Amplification Attacks
 + Direct original request to broadcast address 
 + Prevention: notallow direct broadcast to be routed into network from outside
+
 ![amplification](amplification.png)
 #### DNS Amplification Attacks
 + use DNS requests with spoofed source address being the target

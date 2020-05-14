@@ -6,6 +6,7 @@
     + Interconnect networks with differing trust
     + __A singlechoke point__ of control and monitoring
     + Auditing and controlling access → alarms for abnormal behavior
+
 ![firewall](firewall.png)
 ### Goals
 1. All traffic must pass through the firewall
@@ -43,6 +44,7 @@ Apply rules to packets in/out of firewall based on information in packet header
 + TCP or UDP source & destination ports
 + TCP Flags (SYN, ACK, FIN, RST, PSH, etc)
 + ICMP message type
+
 ![filtering](fw_filtering.png)
 #### FW acts according to its policy
 +  Check rule on IP and TCP header in order
@@ -52,6 +54,7 @@ Apply rules to packets in/out of firewall based on information in packet header
             + more conservative, controlled, visible to users
         + __forward-permit__ unless expressly prohibited (open policy)
             + easier to manage/but less secure
+
 ![ex1](fwex1.png)
 ![ex2](fwex2.jpg)
 #### Port numbering
@@ -83,8 +86,11 @@ Review packet header information but also keeps info on TCP connections
 + stateful inspection firewall tightens rules for TCP traffic using a directory of TCP connections
 + only allow incoming traffic to high-numbered ports for packets matching an entry in this directory
 + may also track TCP sequence numbers as well
+
 ![stateful](statefile.png)
+
 ![stateful](stateful_fig.png)
 + created for outbound TCP
 + Incoming traffic to high-numbered ports are allowed if they fit to the profile of one in this directory
+
 ![outbounf](outbound.png)
