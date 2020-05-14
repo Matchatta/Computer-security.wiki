@@ -122,7 +122,7 @@ There is only ine protection that can against this vulnerability, that is blocki
 + __Solution__: Firewall drop all too small fragment that not include port number. 
 
 ![tiny](tiny.jpg)
-![tiny](tiny2.png)
+![tiny](tiny2.jpg)
 
 ### TCP Flag Attacks
 + TCP’s three way handshake uses different flags to influence the way TCP segments are processed
@@ -130,7 +130,7 @@ There is only ine protection that can against this vulnerability, that is blocki
     + URG (urgent), ACK, PSH (push), RST (reset), SYN (sync seqno), FIN (finish)
 + Abuse the setting of these flags may cause the servers to crash or hang
 
-![flag](flag.png)
+![flag](flag.jpg)
 #### Example
 + Send a packet with both SYN and FIN bits set
 + Victim host processes SYN flag first
@@ -144,13 +144,13 @@ There is only ine protection that can against this vulnerability, that is blocki
 + Since most authentication only occurs at the start of a TCP session, this allows the hacker to gain access to a machine.
 + Use __Source routing__ or __guess Seq. No.__ or __Use ARP Spoofing__
 
-![hijack](hijacking.png)
+![hijack](hijacking.jpg)
 ### ARP Spoofing
 + ARP maps MAC addresses to IP addresses.
 + Attacker sends ARP reply telling his MAC address 
 + Attacker can get information from victim
 
-![arp](arp.png)
+![arp](arp.jpg)
 ### TCP SYN Attack
 + TCP/IP relies on the use of multiple timers during the lifetime of a session
     + FIN_WAIT and KEEP_ALIVE timer
@@ -158,7 +158,7 @@ There is only ine protection that can against this vulnerability, that is blocki
     + After receiving SYN,  no limit is set on the time to wait
     + Sending many packets cause multiple TCP sessions to stay open
 
-![tcp](TCP.png)
+![tcp](TCP.jpg)
 ![tcp](TCP2.jpg)
 ## DoS Attack
 + DoS attack is an attempt to compromise availability
@@ -181,7 +181,7 @@ There is only ine protection that can against this vulnerability, that is blocki
     + attack’s source could be clearly identified, so a legal action can be taken
     + Attackers want to hide the identity of the source. So they hide themselves by __IP Address spoofing__, __SYN Spoofing__
 
-![classic dos](classic.png)
+![classic dos](classic.jpg)
 ### IP Address Spoofing
 + use forged source addresses
 + generate large volumes of packets directed at target with different, random, source addresses
@@ -195,7 +195,7 @@ There is only ine protection that can against this vulnerability, that is blocki
 + overflowing tables used to manage them
 + Hence, this is an attack on system resources
 
-![syn](syn.png)
+![syn](syn.jpg)
 
 #### Attackers often use spoofed addresses either
 + random source addresses
@@ -228,9 +228,9 @@ There is only ine protection that can against this vulnerability, that is blocki
 + Attacker can use Botnetto generate many INVITErequests for DDoS attack
 + A lot of load on SIP proxy will cause DoS
 
-![initiation](initiation.png)
-![invite](invite.png)
-![sip](sip.png)
+![initiation](initiation.jpg)
+![invite](invite.jpg)
+![sip](sip.jpg)
 #### HTTP-based Attacks
 + __HTTP Flood__
     + Attack that bombards(ยิงรัวๆ) Web servers with HTTP requests
@@ -264,7 +264,7 @@ __Slowloris__
     + __zombies__ with backdoor programs installed
     + Large collection of zombies form a botnet under attacker’s control
 
-![ddos](ddos.png)
+![ddos](ddos.jpg)
 ### Reflection Attack
 + use normal behavior of network
 + attacker sends packet with spoofed source addressbeing that of target to a server
@@ -276,12 +276,12 @@ __Slowloris__
 + further variation creates a __self-contained loop__ between intermediary and target e.g. echo service
 + fairly easy to filter and block suspicious combinations of source & destination ports
 
-![reflection](reflection.png)
+![reflection](reflection.jpg)
 ### Amplification Attacks
 + Direct original request to broadcast address 
 + Prevention: notallow direct broadcast to be routed into network from outside
 
-![amplification](amplification.png)
+![amplification](amplification.jpg)
 #### DNS Amplification Attacks
 + use DNS requests with spoofed source address being the target
 + exploit DNS behavior to convert a small request to a much larger response
