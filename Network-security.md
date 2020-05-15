@@ -24,11 +24,11 @@
 
 #### DMZ
 ___DMZ___ : ___DMZ___ or ___demilitarized zone___ is a physical or logical subnetwork that contains and exposes an organization's external-facing services to an untrusted, usually larger, network such as the Internet. 
-    + ___Purpose___: To add additional layer of security to an local area network(LAN) or organization
++ ___Purpose___: To add additional layer of security to an local area network(LAN) or organization
     + For extra security, the __DMZ__ is use with __2 firewalls__
-    + Goal: 
-        1. Contain any compromise to the DMZ
-        2. Prevent attack that will spread to all area of network.
++ Goal: 
+     1. Contain any compromise to the DMZ
+    2. Prevent attack that will spread to all area of network.
 
 ![dmz](dmz.jpg)
 

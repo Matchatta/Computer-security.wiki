@@ -94,3 +94,112 @@ Review packet header information but also keeps info on TCP connections
 + Incoming traffic to high-numbered ports are allowed if they fit to the profile of one in this directory
 
 ![outbounf](outbound.jpg)
+
+### Application-Level Gateway(Proxy server)
++ Act as a relay of application-level traffic
++ user contacts the gateway with remote host name to access
++ __Authenticate themselves__
++ gateway contacts application on remote host and relays TCP segments between server and user
++ Like abufferfrome.g.portscan,applicationattacks
++ must have proxy code for each application
++ Can work as content filtering
++ __more secure than packet filters__
++ easy to log and audit•but have higher overheads 
+
+![ap1](application_level.jpg)
+![ap2](ap2.jpg)
+
+#### Advantage
++ Proxy can log all connections, activity in connections
++ Proxy can provide caching
++ Proxy can do intelligent filtering based on contents
++ Proxy can perform user-level authentication 
+#### Disadvantage
++ Not all services have proxies versions
++ May need different proxy servers for each service
++ Require modification of client
++ low performance
+### Circuit-Level Gateway
++ Set up two TCP connections: one for inside users and one for outside hosts
++ Relay TCP from one connection to the other without examining contents
+    + independent of application logic
+    + determine whether relay is permitted
+![circuit](circuit.jpg)
++ typically used with __trusted inside users__
++ may use application-level gateway for ___inbound traffic___ and circuit-level gateway for ___outbound traffic___
++ hence lower overheads
+![circuit](curcuit2.jpg)
+## Base firewall
++ It can be stand alone machine
++ Running on Common OS e.g. Window, Linux. OSX
++ Implement firewall functions as a software module in a router or LAN switch
++ Several options for locating firewall:
+    + bastion host
+    + host-based firewall
+    + personal firewall
+### Bastion host
++ It is a strongpoint in the network
++ platform for __application/circuit-level gateways__
++ Characteristic
+    + run secure OS version and install only essential services
+    + may require user authentication to access proxy or host
+    + each proxy allows access only to specific hosts
+    + each proxy be small, simple, checked for security
+    + each proxy is independent, run as non-privileged
+    + limited disk access, hence read-only code
+![bastion](bastion_based.jpg)
+### Host-Based Firewall
++ Used to secure individual host
++ available in many OS or can be installed as an add-ons
++ filter packet flows
++ often use in server
++ advantages
+    + tailored filter rules for specific host needs
+    + protect from internal and external threats
+    + __additional layer of protection__ to organization firewalls
+### Personal firewall
++ controls traffic flow to or from PC or workstation
++ for both home or corporate use
++ may be a software module on PC
++ Can be installed in home cable/DSL gateway
++ typically much less complex
++ __Primary role is to deny unauthorized remote access__
++ may also monitor outgoing traffic to detect/block worm/malware activity
+## Firewall Locations and configurations
++ Firewall is positioned to provide a protective barrier
++ It is between internal and external network
++ Security admin must decide on the location and number of firewalls needed
++ Many options proposed
+## DMZ
++ Goal is to add an additional layer of security to Internal network
++ External attacker only has access to equipment in the DMZ, but they cannot access to another part of network
+![dmz](dmz2.jpg)
+## Virtual Private Networks (VPN)
+![vpn](vpn.jpg)
+## Firewall Topologies
+### Host-based firewall & Personal firewall & Screening router
+For home-office and small office
+![screen](screen.jpg)
+### Single bastion inline
+For small and medium organization
+![single](single.jpg)
+### Single bastion T
+For medium-large organizations
+![single](singleT.jpg)
+### Double bastion inline
+For large businesses and government organizations
+![double](double.jpg)
+### Double bastion T
+For large company or government network
+![single](doubleT.jpg)
+## NGFW VS WAF
+### NGFW (Next-Generation Firewall)
++ Combine several functions of network security devices e.g.,
+    + NAT
+    + IDS/ IPS
+    + Packet filtering FW, Stateful inspection FW
+    + May include deep packet inspection (look at actual data)
+### WAF (Web Application Firewall)
++ Design specifically for protection from Web attacks
++ Check only at the specific Application layer fields of a web application
++ compensate for insecure coding practices
