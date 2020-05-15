@@ -124,10 +124,12 @@ Review packet header information but also keeps info on TCP connections
 + Relay TCP from one connection to the other without examining contents
     + independent of application logic
     + determine whether relay is permitted
+
 ![circuit](circuit.jpg)
 + typically used with __trusted inside users__
 + may use application-level gateway for ___inbound traffic___ and circuit-level gateway for ___outbound traffic___
 + hence lower overheads
+
 ![circuit](curcuit2.jpg)
 ## Base firewall
 + It can be stand alone machine
@@ -147,6 +149,7 @@ Review packet header information but also keeps info on TCP connections
     + each proxy be small, simple, checked for security
     + each proxy is independent, run as non-privileged
     + limited disk access, hence read-only code
+
 ![bastion](bastion_based.jpg)
 ### Host-Based Firewall
 + Used to secure individual host
@@ -173,24 +176,31 @@ Review packet header information but also keeps info on TCP connections
 ## DMZ
 + Goal is to add an additional layer of security to Internal network
 + External attacker only has access to equipment in the DMZ, but they cannot access to another part of network
+
 ![dmz](dmz2.jpg)
 ## Virtual Private Networks (VPN)
+
 ![vpn](vpn.jpg)
 ## Firewall Topologies
 ### Host-based firewall & Personal firewall & Screening router
 For home-office and small office
+
 ![screen](screen.jpg)
 ### Single bastion inline
 For small and medium organization
+
 ![single](single.jpg)
 ### Single bastion T
 For medium-large organizations
+
 ![single](singleT.jpg)
 ### Double bastion inline
 For large businesses and government organizations
+
 ![double](double.jpg)
 ### Double bastion T
 For large company or government network
+
 ![single](doubleT.jpg)
 ## NGFW VS WAF
 ### NGFW (Next-Generation Firewall)
