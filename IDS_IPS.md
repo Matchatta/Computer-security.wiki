@@ -65,6 +65,7 @@
 5. visit web sites that cater to disgruntled employees
 6. perform large downloads and file copying
 7. access the network during off hours
+---
 ## IDS
 Intrusion Detection Systems
 + is a system monitoring for suspicious traffics 
@@ -117,6 +118,7 @@ Logging is a fundamental tool for intrusion detection
     + additional overhead but specific to IDS task
     + often log individual actions
     + may contain fields for: subject, action, object, exception-condition, resource-usage, time-stamp
+---
 ## IDS techniques
 + Two approaches, often used in combination:
     + __signature detection__ –define a fixed pattern behavio
@@ -164,6 +166,8 @@ Logging is a fundamental tool for intrusion detection
 ![snort](snort_rule.jpg)
 ##### Example
 ![snort](snort_example.jpg)
+
+---
 ## Intrusion Prevention Systems  (IPS)
 + __inline IDS__ that can block traffic like a firewall
 + firewall can have inline IDS capabilities

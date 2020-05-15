@@ -53,7 +53,7 @@ ___DMZ___ : ___DMZ___ or ___demilitarized zone___ is a physical or logical subne
 + Exploiting software bugs, buffer Over flows: __IPS/ IDS__
 + Denail od Service (DoS attack): __Ingress filtering and IDS/ IPS__
 + Packet sniffing: __Encryption(SSH, SSL, HTTPS, TLS)__
-
+---
 ## Security Attack in TCP/IP
 + TCP Port Scan
 + IP Address Spoofing Attack
@@ -160,6 +160,7 @@ There is only ine protection that can against this vulnerability, that is blocki
 
 ![tcp](TCP.jpg)
 ![tcp](TCP2.jpg)
+---
 ## DoS Attack
 + DoS attack is an attempt to compromise availability
 + NIST Computer Security Incident Handling Guide defines a DoSattack as: “DoS is an action that prevents or impairs the authorized use of networks, systems, or applications by exhausting resources such as central processing units (CPU), memory, bandwidth, and disk space.”

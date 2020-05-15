@@ -28,6 +28,7 @@
 + may cannot protect __threats from internal__
 + improperly secure wireless LAN
 + laptop, PDA, portable storage device __infected outside__ then used inside => BYOD (Bring Your Own Device)
+---
 ## Type of FW
 + __Positive filter__: allow packet that meets criteria
 + __Negative filter__: reject 
@@ -133,6 +134,7 @@ Review packet header information but also keeps info on TCP connections
 
 ![circuit](curcuit2.jpg)
 
+---
 ## Base firewall
 + It can be stand alone machine
 + Running on Common OS e.g. Window, Linux. OSX
@@ -176,16 +178,17 @@ Review packet header information but also keeps info on TCP connections
 + It is between internal and external network
 + Security admin must decide on the location and number of firewalls needed
 + Many options proposed
+---
 ## DMZ
 + Goal is to add an additional layer of security to Internal network
 + External attacker only has access to equipment in the DMZ, but they cannot access to another part of network
 
 ![dmz](dmz2.jpg)
-
+---
 ## Virtual Private Networks (VPN)
 
 ![vpn](vpn.jpg)
-
+---
 ## Firewall Topologies
 ### Host-based firewall & Personal firewall & Screening router
 For home-office and small office
@@ -211,7 +214,7 @@ For large businesses and government organizations
 For large company or government network
 
 ![single](doubleT.jpg)
-
+---
 ## NGFW VS WAF
 ### NGFW (Next-Generation Firewall)
 + Combine several functions of network security devices e.g.,
